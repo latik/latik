@@ -1,5 +1,3 @@
-# Alex Latkovskyi
-
 Backend engineer in payments. I build payment systems, and I build the way AI agents write software for them: from a written spec, behind gates.
 
 ## What I do
